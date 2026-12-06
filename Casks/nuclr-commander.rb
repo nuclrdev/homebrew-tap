@@ -4,9 +4,9 @@
 cask "nuclr-commander" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.0.85"
-  sha256 arm:   "bb32117b71c26f6cff9593ad94e6f309f3bd52ff38658264940acaaf165e782c",
-         intel: "4d62e96be71eaee3dd90170a8e0f4aace4a1d7c1bb4227a877e000f6f1893137"
+  version "1.0.96"
+  sha256 arm:   "346205c840c1670c10577f1c5cfe3070a678c802533197120f5308b3b2e6977c",
+         intel: "ce2df19b3566c19d4b39bd6fbe45eb241f0321c07f8b97cfedeb689766361295"
 
   # The counted redirect, so Homebrew installs show up in the download stats;
   # it resolves to the immutable object on downloads.nuclr.dev.
